@@ -45,13 +45,12 @@ Ihr schreibt lieber in Word? Das geht auch, der Assistent liest dann eure Word-D
 | `/konsistenz` | passen Oberziel, Teilziele, Arbeitspakete und Workload zusammen? |
 | `/review [teil]` | Gutachten nach den Kriterien der Lehrenden |
 | `/word` | das Exposé nach Word rendern; wer in Word schreibt: Literaturverzeichnis erzeugen und Zitate prüfen |
-| `/ki-angaben` | „Angaben zur Nutzung von KI“ aus dem Protokoll entwerfen |
 | `/aktualisieren` | neue Kursmaterialien holen |
 
 ## Regeln
 
-Die KI-Regeln des Leitfadens der Fakultät gelten auch hier; die Kurzfassung steht in [kurs/ki-regeln.md](kurs/ki-regeln.md). Das Wichtigste: Ihr prüft alles, was der Assistent liefert, ihr übernehmt keinen Text ungeprüft, ihr gebt ihm keine personenbezogenen Daten und keine PDFs aus Lizenzdatenbanken, und ihr dokumentiert die Nutzung.
+Die KI-Regeln des Leitfadens der Fakultät gelten auch hier; die Kurzfassung steht in [kurs/ki-regeln.md](kurs/ki-regeln.md). Das Wichtigste: Ihr prüft alles, was der Assistent liefert, ihr übernehmt keinen Text ungeprüft, ihr gebt ihm keine personenbezogenen Daten und keine PDFs aus Lizenzdatenbanken, und jede Person gibt ihr KI-Protokoll ab.
 
 ## Abgabe
 
-Zu jeder Abgabe (vorläufig, 1. Abgabe, final) über die Aufgabe im Teams-Raum: `expose/abgabe/expose.docx` (oder eure Word-Datei), die Präsentation als PowerPoint und von jeder Person ihren Ordner `KI-Protokoll` als eigenes ZIP. Termine in [kurs/termine.md](kurs/termine.md).
+Zu jeder Abgabe (vorläufig, 1. Abgabe, final) über die Aufgabe im Teams-Raum: `expose/abgabe/expose.docx` (oder eure Word-Datei), die Präsentation als PowerPoint und von jeder Person ihren Ordner `KI-Protokoll` als eigenes ZIP. Wer statt des Kursassistenten ein anderes KI-Werkzeug genutzt hat, lädt statt des Protokolls ein eigenes Dokument hoch, in dem die Person beschreibt, wofür und wie sie KI genutzt hat, und diese Nutzung reflektiert. Einen Abschnitt zur Nutzung von KI im Exposé gibt es nicht. Termine in [kurs/termine.md](kurs/termine.md).

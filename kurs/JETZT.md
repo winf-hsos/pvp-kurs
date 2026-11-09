@@ -1,5 +1,7 @@
 # Was jetzt dran ist
 
+**Neu am 09.11.2026: kein KI-Abschnitt mehr im Exposé.** Die Abschnitte „Angaben zur Nutzung von KI“ und „Erklärung zum Einsatz von KI“ entfallen; steht einer davon schon in eurem Exposé, löscht ihn (in Quarto die Zeile mit `90-angaben-zur-nutzung-von-ki.qmd` am Ende von `expose/expose.qmd`). Zur finalen Abgabe am Di 15.12. gibt jede Person ihren Ordner `KI-Protokoll` als ZIP ab. Wer statt des Kursassistenten ein anderes KI-Werkzeug genutzt hat, lädt statt des Protokolls ein eigenes Dokument hoch, in dem die Person beschreibt, wofür und wie sie KI genutzt hat, und diese Nutzung reflektiert. Der Befehl `/ki-angaben` ist deshalb weggefallen.
+
 **Woche 4, Di 13.10.2026: Quellenbewertung und Zitieren**
 
 1. Quellen für euren Literaturreview mit `/quelle` prüfen und in `literatur.bib` aufnehmen; der Assistent prüft sie dabei nach der Checkliste zur Bewertung einer Quelle.

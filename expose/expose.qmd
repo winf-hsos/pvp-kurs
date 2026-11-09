@@ -30,5 +30,3 @@ Namen gehören erst in die Abgabefassung, nicht in Entwürfe.
 
 ::: {#refs}
 :::
-
-{{< include teile/90-angaben-zur-nutzung-von-ki.qmd >}}

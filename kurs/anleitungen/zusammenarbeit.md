@@ -17,6 +17,6 @@ Je klarer die Aufteilung, desto seltener schreibt ihr in derselben Datei. Müsse
 
 Jede Person hat ihr eigenes Protokoll in `KI-Protokoll/`. Zu jeder Abgabe gibt **jede Person ihr Protokoll als ZIP** ab, benannt mit Gruppennummer und einer Ziffer, etwa `KI-Protokoll_Gruppe-07_1.zip`, `_2.zip`, `_3.zip`. Namen sind nicht nötig.
 
-Für den Abschnitt „Angaben zur Nutzung von KI“ braucht die Person mit der Gesamtfassung alle drei Protokolle: Sie entpackt die ZIPs der anderen nach `expose/notizen/protokolle/2/` und `.../3/`, dann bezieht `/ki-angaben` sie mit ein.
+Wer statt des Kursassistenten ein anderes KI-Werkzeug genutzt hat, lädt statt des Protokolls ein eigenes Dokument hoch, in dem die Person beschreibt, wofür und wie sie KI genutzt hat, und diese Nutzung reflektiert. Einen Abschnitt zur Nutzung von KI im Exposé gibt es nicht (`kurs/ki-regeln.md`).
 
 Wer Git kennt, kann den Ordner auch als gemeinsames Repository führen. Für den Kurs ist das nicht nötig.

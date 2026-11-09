@@ -24,7 +24,6 @@ Kommentare der Lehrenden in der Word-Datei liest der Assistent mit; fragt ihn, w
 | `/evidenztabelle` | schreibt die Tabelle nach `expose/notizen/` und macht daraus eine Word-Datei zum Kopieren |
 | `/konsistenz`, `/review` | lesen eure Word-Datei und melden, was fehlt, mit Fundstelle |
 | `/word` | prüft Zitate gegen die Literatur, erzeugt das Literaturverzeichnis und erinnert an die Abgabe |
-| `/ki-angaben` | entwirft den Abschnitt im Chat; ihr übertragt ihn |
 
 ## Zitieren und Literaturverzeichnis
 
@@ -36,4 +35,4 @@ Wer mit Zotero oder Citavi arbeitet, kann dabei bleiben: Einträge aus `literatu
 
 ## Abgabe
 
-Das Word-Dokument, die Präsentation als PowerPoint und von jeder Person ihr Ordner `KI-Protokoll` als eigenes ZIP, wie in `kurs/anleitungen/zusammenarbeit.md` beschrieben.
+Das Word-Dokument, die Präsentation als PowerPoint und von jeder Person ihr Ordner `KI-Protokoll` als eigenes ZIP (wer ein anderes KI-Werkzeug genutzt hat, stattdessen ein eigenes Dokument zur KI-Nutzung), wie in `kurs/anleitungen/zusammenarbeit.md` beschrieben.

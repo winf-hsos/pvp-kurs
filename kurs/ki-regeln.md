@@ -21,8 +21,9 @@ Das gilt nach dem Leitfaden als Täuschungsversuch.
 
 ## Pflicht
 
-- **Dokumentieren:** ein Abschnitt „Angaben zur Nutzung von KI“ im Exposé (Werkzeug, Version, Zeitraum, wofür) und die unterschriebene „Erklärung zum Einsatz von KI“. Den Entwurf schreibt `/ki-angaben`.
-- **Protokoll abgeben:** Der Leitfaden sagt, dass die Betreuungsperson die Prompts einfordern kann. In diesem Modul geschieht das immer, über den Ordner `KI-Protokoll`, der bei jeder Person von selbst entsteht und den jede Person abgibt.
+- **Protokoll abgeben:** Der Leitfaden sagt, dass die Betreuungsperson die Prompts einfordern kann. In diesem Modul geschieht das immer, über den Ordner `KI-Protokoll`, der bei jeder Person von selbst entsteht und den jede Person als ZIP abgibt.
+- **Anderes Werkzeug:** Wer statt des Kursassistenten ein anderes KI-Werkzeug genutzt hat, lädt statt des Protokolls ein eigenes Dokument hoch, in dem die Person beschreibt, wofür und wie sie KI genutzt hat, und diese Nutzung reflektiert.
+- **Kein Abschnitt im Exposé:** In einer Abschlussarbeit verlangt der Leitfaden einen Abschnitt „Angaben zur Nutzung von KI“ und eine unterschriebene „Erklärung zum Einsatz von KI“. Im Exposé dieses Moduls entfallen beide, weil das Protokoll oder euer eigenes Dokument sie ersetzt.
 - **Quellen prüfen:** Was die KI an Quellen nennt, sucht ihr im Original, prüft es und zitiert es korrekt. KI-Werkzeuge erfinden Quellen.
 - **Verantwortung:** Für die fachliche Richtigkeit jedes Satzes seid ihr verantwortlich, nicht der Assistent.
 
