@@ -24,15 +24,15 @@ Ladet den Kursordner als ZIP von [github.com/winf-hsos/pvp-kurs](https://github.
 
 1. Startet OpenCode. Links seht ihr die Liste **Projects**.
 2. Klickt auf das kleine Ordnersymbol mit Plus neben *Projects* (*Add project*) und wählt den Kursordner.
-3. **Den Kursschlüssel eintragen, bevor ihr den Assistenten zum ersten Mal fragt.** Ohne Schlüssel antwortet das Kursmodell nicht, sondern meldet nur „OpenAI API key is missing“. Für das Kursmodell GPT-6 Luna bekommt ihr in der Veranstaltung einen Schlüssel, eine lange Zeichenfolge, über den Teams-Raum. Klickt in OpenCode unten links auf **Settings**, dann links auf **Providers**. Bei **OpenAI** auf **+ Connect** klicken (steht es nicht in der Liste, zuerst *Show more providers*), **API key** wählen und den Schlüssel einfügen.
-4. Klickt **New session**. Unter dem Eingabefeld steht das Modell, das der Kursordner voreingestellt hat: GPT-6 Luna (Kursmodell).
+3. **Euren GWDG-Schlüssel eintragen, bevor ihr den Assistenten zum ersten Mal fragt.** Das Kursmodell Qwen3 Coder Next läuft bei der GWDG, dem Rechenzentrum für die Wissenschaft in Göttingen, und jede Person erzeugt sich dafür mit ihrer Hochschulkennung selbst einen kostenlosen Schlüssel. Wie ihr ihn erzeugt und in OpenCode eintragt, zeigt die Anleitung [OpenCode mit eigenem GWDG-Schlüssel](https://hands-on-computer-science.de/ds/de/items/opencode-gwdg-key/) Schritt für Schritt. Ohne Schlüssel antwortet das Kursmodell nicht, sondern meldet einen Fehler.
+4. Klickt **New session**. Unter dem Eingabefeld steht das Modell, das der Kursordner voreingestellt hat: Qwen3 Coder Next (Kursmodell). Wer einen eigenen OpenAI-Schlüssel hat, den er selbst erzeugt und bezahlt, kann stattdessen GPT-6 Luna wählen.
 5. Tippt `/einrichtung` und Enter.
 
-**Der Schlüssel ist wie ein Passwort.** Jede Antwort des Assistenten kostet Geld, und der Kurs bezahlt sie. Gebt den Schlüssel niemandem außerhalb des Kurses weiter, legt ihn in keine Datei im Kursordner und fügt ihn nie in den Chat ein, auch nicht in den mit eurem Assistenten.
+**Der Schlüssel ist wie ein Passwort.** Wer ihn hat, arbeitet unter eurem Namen und verbraucht eure Limits bei der GWDG. Gebt ihn niemandem weiter, legt ihn in keine Datei im Kursordner und fügt ihn nie in den Chat ein, auch nicht in den mit eurem Assistenten. Meldet OpenCode den Fehler 429, hat der Assistent eine Grenze der GWDG erreicht: eine Minute warten und `continue` tippen.
 
-**Meldet OpenCode, der Schlüssel sei falsch,** stehen meist unsichtbare Zeichen oder ein Leerzeichen vor oder hinter dem Schlüssel, vor allem nach dem Kopieren aus Teams oder Word. Geht in OpenCode auf **Settings**, dann **Providers**, entfernt dort OpenAI (*Remove*), verbindet es mit **+ Connect** neu und fügt den Schlüssel noch einmal ein, ohne etwas davor oder dahinter.
+**Meldet OpenCode, der Schlüssel sei falsch,** stehen meist unsichtbare Zeichen oder ein Leerzeichen vor oder hinter dem Schlüssel, vor allem nach dem Kopieren aus Teams oder Word. Öffnet in OpenCode unter **Settings**, **Providers** den Dialog zum Verbinden von **GWDG SAIA** noch einmal und fügt den Schlüssel neu ein, ohne etwas davor oder dahinter.
 
-Ohne Schlüssel oder wenn das Kursmodell einmal nicht antwortet, wählt ihr unter dem Eingabefeld das kostenlose Modell **Beam Free** (`opencode/beam-free`); es braucht keinen Schlüssel.
+Ohne Schlüssel oder wenn das Kursmodell einmal nicht antwortet, wählt ihr unter dem Eingabefeld eines der kostenlosen Modelle von OpenCode, zu erkennen an *free* im Namen; sie brauchen keinen Schlüssel.
 
 ## Teil 2: der Assistent übernimmt
 
